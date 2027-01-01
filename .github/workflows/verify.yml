@@ -1,0 +1,22 @@
+name: Module checks / 模块检查
+on:
+  push:
+    branches: [main, 'review/code-*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test the SDK and build the sample / 测试接口并编译示例
+        shell: pwsh
+        run: |
+          ./build.ps1 -SdkOnly
+          python -B -X utf8 tests/check.py --sdk-only

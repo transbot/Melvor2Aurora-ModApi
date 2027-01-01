@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Aurora.ModApi/Aurora.ModApi.csproj"/>
+    <Compile Include="../Runtime/Package.cs" />
+    <Compile Include="../Runtime/TextTable.cs" />
+    <Compile Include="../Runtime/Disk.cs" />
+  </ItemGroup>
+</Project>
