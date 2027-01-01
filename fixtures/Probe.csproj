@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName Condition="'$(ProbeId)'!=''">$(ProbeId)</AssemblyName>
+    <AssemblyName Condition="'$(ProbeId)'==''">example.observer</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../src/Aurora.ModApi/Aurora.ModApi.csproj" Private="false"/>
+  </ItemGroup>
+</Project>

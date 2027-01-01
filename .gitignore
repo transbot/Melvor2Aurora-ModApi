@@ -1,0 +1,12 @@
+bin/
+obj/
+artifacts/
+dist/
+*.user
+*.suo
+*.auroramod
+*.nupkg
+.vs/
+.idea/
+__pycache__/
+*.pyc
